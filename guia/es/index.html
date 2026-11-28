@@ -6,7 +6,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Red INEMA — tu empresa citada de la forma correcta: una página de socios ética</title>
+<title>Red INEMA — tu empresa citada de la forma correcta: una página de aliados ética</title>
 <meta name="description" content="Proyecto gratis de INEMA. Los miembros invitados reciben una página en inema.club con su historia, un caso real de IA y el enlace a su sitio, por mérito, sin pagos y sin intercambio de enlaces. Cómo lo vamos a implementar, las 4 reglas y el verificador de sitios.">
 <meta property="og:title" content="Red INEMA — tu empresa citada de la forma correcta">
 <meta property="og:description" content="La IA recomienda a quien es citado. Un enlace comprado es un riesgo. La Red INEMA te cita. Gratis en inema.club, directo en internet.">
@@ -356,6 +356,12 @@
   .hero .f2{align-self:start}
   @media (max-width:480px){ .manchete{font-size:clamp(1.6rem,6.4vw,2.2rem)} }
   .quem-img{width:100%;aspect-ratio:3/2;object-fit:cover;display:block}
+  /* etiquetas longas (Quem convida, O conferidor): coluna própria, sem invadir o texto */
+  .quem{grid-template-columns:150px minmax(0,1fr)}
+  @media (max-width:480px){ .quem{grid-template-columns:1fr} }
+  .tag{white-space:normal;line-height:1.25;max-width:100%}
+  #prova .numeros{grid-template-columns:repeat(3,minmax(0,1fr))}
+  @media (max-width:900px){ #prova .numeros{grid-template-columns:1fr} }
   .cal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:26px}
   .cal .bloco .mes{font:800 .8rem Sora,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--amb-t)}
   .cal .bloco h3{margin-top:6px}
@@ -385,7 +391,7 @@
 <header class="hero" id="top"><div class="wrap">
   <div class="h-top">
     <h1>
-      <span class="marcao"><span class="vigia">Red</span> <span class="esp">INEMA · socios de la comunidad</span></span><span class="vh">: </span>
+      <span class="marcao"><span class="vigia">Red</span> <span class="esp">INEMA · aliados de la comunidad</span></span><span class="vh">: </span>
       <span class="manchete"><span class="l">La IA elige a quien es citado.</span> <span class="l">Comprar enlaces es un riesgo.</span> <span class="l"><em>La Red INEMA te cita.</em></span></span>
     </h1>
     <p class="lead">¿Ya usas IA en tu trabajo y quieres que Google y las IA lo sepan? En la Red INEMA, los miembros invitados reciben una página en inema.club con su propia historia, un caso real y el enlace a su sitio. Es una cita hecha de la forma que las reglas de Google aceptan: por mérito, sin pagos y sin intercambio de enlaces.</p>
@@ -411,7 +417,7 @@
 <!-- ========== EM UMA FRASE ========== -->
 <section id="resumo"><div class="wrap"><div class="col">
   <p class="kicker">En una frase</p>
-  <p class="frase"><strong>Quieres que tu empresa aparezca cuando alguien le pregunta a Google o a una IA, sin caer en trucos que Google castiga.</strong> La Red INEMA es la página de socios de inema.club: cada miembro invitado recibe una página escrita por la comunidad, con:</p>
+  <p class="frase"><strong>Quieres que tu empresa aparezca cuando alguien le pregunta a Google o a una IA, sin caer en trucos que Google castiga.</strong> La Red INEMA es la página de aliados de inema.club: cada miembro invitado recibe una página escrita por la comunidad, con:</p>
   <ul class="tres-j">
     <li><b>tu historia</b>: quién eres y qué haces, con nuestras palabras;</li>
     <li><b>un caso real de IA</b>: qué cambió en tu trabajo, con pruebas;</li>
@@ -446,7 +452,7 @@
   <hr class="risco">
   <p class="kicker">Cómo funciona</p>
   <h2>De la invitación a la página publicada, en 6 pasos</h2>
-  <p class="sub">Así es como lo vamos a implementar. Cada paso tiene una protección, para que la página ayude al socio y nunca parezca un esquema.</p>
+  <p class="sub">Así es como lo vamos a implementar. Cada paso tiene una protección, para que la página ayude al aliado y nunca parezca un esquema.</p>
   <div class="passos">
     <article class="passo">
       <header><span class="n">1</span><h3>La invitación, por mérito</h3></header>
@@ -455,12 +461,12 @@
     </article>
     <article class="passo">
       <header><span class="n">2</span><h3>La ficha y el caso real</h3></header>
-      <div class="quem"><span class="tag">El socio</span><p>Responde con nombre, empresa, sitio, ciudad, qué hace y un caso real en el que la IA cambió el trabajo, con la prueba (captura o enlace).</p></div>
+      <div class="quem"><span class="tag">El aliado</span><p>Responde con nombre, empresa, sitio, ciudad, qué hace y un caso real en el que la IA cambió el trabajo, con la prueba (captura o enlace).</p></div>
       <p class="porque"><span>Por qué</span>La página solo vale si cuenta algo verdadero que ayuda a quien lee.</p>
     </article>
     <article class="passo">
       <header><span class="n">3</span><h3>La prueba de que el sitio es tuyo</h3></header>
-      <div class="quem"><span class="tag">El socio</span><p>Deja en el sitio una señal acordada: un archivo pequeño, un registro en el dominio o una línea en el encabezado. Quien cuida el sitio lo hace en 2 minutos.</p></div>
+      <div class="quem"><span class="tag">El aliado</span><p>Deja en el sitio una señal acordada: un archivo pequeño, un registro en el dominio o una línea en el encabezado. Quien cuida el sitio lo hace en 2 minutos.</p></div>
       <p class="porque"><span>Por qué</span>Sin eso, cualquiera diría que el sitio de otra empresa es suyo.</p>
     </article>
     <article class="passo">
@@ -472,13 +478,13 @@
     <article class="passo">
       <header><span class="n">5</span><h3>El texto, aprobado por ti</h3></header>
       <div class="quem"><span class="tag">Quien invita</span><p>Escribe la historia con las palabras de la comunidad (nunca copia el "acerca de" del sitio) y la traduce al inglés y al español, si corresponde.</p></div>
-      <div class="quem"><span class="tag">El socio</span><p>Lee el texto final y lo aprueba por escrito. Vale como autorización para usar nombre, foto y caso.</p></div>
+      <div class="quem"><span class="tag">El aliado</span><p>Lee el texto final y lo aprueba por escrito. Vale como autorización para usar nombre, foto y caso.</p></div>
       <p class="porque"><span>Por qué</span>El texto único es lo que Google valora, y la aprobación protege a ambas partes.</p>
     </article>
     <article class="passo">
       <header><span class="n">6</span><h3>La página publicada y la revisión</h3></header>
       <div class="quem"><span class="tag">Quien invita</span><p>Publica la página y, cada cierto tiempo, vuelve a ejecutar el verificador con todos y abre cada sitio.</p></div>
-      <div class="quem"><span class="tag">El socio</span><p>Mantiene la señal en el sitio mientras quiera estar en la Red. Si desaparece y no se corrige, la página se retira.</p></div>
+      <div class="quem"><span class="tag">El aliado</span><p>Mantiene la señal en el sitio mientras quiera estar en la Red. Si desaparece y no se corrige, la página se retira.</p></div>
       <p class="porque"><span>Por qué</span>Un sitio cambia de dueño, de rubro o es hackeado. La revisión impide que la Red apunte a algo que ya no es verdad.</p>
     </article>
   </div>
@@ -517,11 +523,11 @@
       <div class="jl-diag">
 <div class="diag" data-diag>
 <div class="ctl"><span data-rot>Texto único</span><button type="button" data-btn>Pausar</button></div>
-<svg viewBox="0 0 360 340" role="img" aria-label="Diagrama del texto único: la ficha del socio se convierte en una historia escrita por la comunidad, el socio la aprueba y la página se publica">
+<svg viewBox="0 0 360 340" role="img" aria-label="Diagrama del texto único: la ficha del aliado se convierte en una historia escrita por la comunidad, el aliado la aprueba y la página se publica">
 <line class="lnk" x1="30" y1="76" x2="30" y2="268"/>
-<g class="nd" data-dwell="900" transform="translate(30,20)"><rect width="300" height="56" rx="12"/><text class="t" x="16" y="24">1 · La ficha del socio</text><text class="s" x="16" y="43">qué hace, el caso, la prueba</text></g>
+<g class="nd" data-dwell="900" transform="translate(30,20)"><rect width="300" height="56" rx="12"/><text class="t" x="16" y="24">1 · La ficha del aliado</text><text class="s" x="16" y="43">qué hace, el caso, la prueba</text></g>
 <g class="nd wait" data-dwell="2400" data-checks="escribiendo|revisando la prueba|historia lista ✓" data-pref="texto:" transform="translate(30,118)"><rect width="300" height="56" rx="12"/><text class="t" x="16" y="24">2 · Se escribe la historia</text><text class="s" x="16" y="43">con las palabras de la comunidad</text></g>
-<g class="nd" data-dwell="1400" transform="translate(30,216)"><rect width="300" height="56" rx="12"/><text class="t" x="16" y="24">3 · El socio aprueba</text><text class="s" x="16" y="43">por escrito, antes de publicar</text></g>
+<g class="nd" data-dwell="1400" transform="translate(30,216)"><rect width="300" height="56" rx="12"/><text class="t" x="16" y="24">3 · El aliado aprueba</text><text class="s" x="16" y="43">por escrito, antes de publicar</text></g>
 <text class="ping" x="180" y="322" text-anchor="middle" data-ping></text>
 <circle class="ring" r="20"/><circle class="tok" r="9"/>
 </svg>
@@ -531,7 +537,7 @@
         <p class="num">Regla 2</p>
         <h3>Cada página cuenta una historia única</h3>
         <p class="bom">Para que la página le sirva a quien lee, y no solo al enlace.</p>
-        <p>Nada de plantillas copiadas con el nombre cambiado. Cada socio tiene su propia historia, un resultado con pruebas y, si quiere, una frase suya. Sin prueba, el resultado queda como una frase del socio, no como una promesa de la comunidad.</p>
+        <p>Nada de plantillas copiadas con el nombre cambiado. Cada aliado tiene su propia historia, un resultado con pruebas y, si quiere, una frase suya. Sin prueba, el resultado queda como una frase del aliado, no como una promesa de la comunidad.</p>
         <p class="analogia"><b>Como en el día a día:</b> una carta de recomendación escrita para esa persona, y no un sello igual para todos.</p>
         <p class="origem">Base: Google llama <a href="https://developers.google.com/search/docs/essentials/spam-policies" target="_blank" rel="noopener">abuso de contenido a gran escala</a> a generar muchas páginas sin valor para quien lee.</p>
       </div>
@@ -540,7 +546,7 @@
       <div class="jl-diag">
 <div class="diag" data-diag>
 <div class="ctl"><span data-rot>Prueba del sitio</span><button type="button" data-btn>Pausar</button></div>
-<svg viewBox="0 0 360 340" role="img" aria-label="Diagrama de la prueba del sitio: el socio deja la señal en el sitio, el verificador la busca y cada cierto tiempo vuelve a revisar">
+<svg viewBox="0 0 360 340" role="img" aria-label="Diagrama de la prueba del sitio: el aliado deja la señal en el sitio, el verificador la busca y cada cierto tiempo vuelve a revisar">
 <line class="lnk" x1="30" y1="76" x2="30" y2="268"/>
 <g class="nd" data-dwell="900" transform="translate(30,20)"><rect width="300" height="56" rx="12"/><text class="t" x="16" y="24">1 · La señal en el sitio</text><text class="s" x="16" y="43">archivo, dominio o encabezado</text></g>
 <g class="nd wait" data-dwell="2600" data-checks="buscando|¿dirección propia?|señal hallada ✓" data-pref="verificador:" transform="translate(30,118)"><rect width="300" height="56" rx="12"/><text class="t" x="16" y="24">2 · El verificador busca</text><text class="s" x="16" y="43">y rechaza direcciones gratuitas</text></g>
@@ -554,7 +560,7 @@
         <p class="num">Regla 3</p>
         <h3>El sitio se comprueba, y se vuelve a revisar</h3>
         <p class="bom">Para que la Red nunca apunte a quien no es quien dice ser.</p>
-        <p>El socio demuestra que el sitio es suyo con una señal acordada. Una dirección gratuita no sirve, porque cualquiera crea una con el nombre que quiera. Después, cada cierto tiempo, todo se vuelve a revisar y cada sitio se abre a mano.</p>
+        <p>El aliado demuestra que el sitio es suyo con una señal acordada. Una dirección gratuita no sirve, porque cualquiera crea una con el nombre que quiera. Después, cada cierto tiempo, todo se vuelve a revisar y cada sitio se abre a mano.</p>
         <p class="analogia"><b>Como en el día a día:</b> el notario que coteja la firma antes de certificarla, y el administrador del edificio que, de vez en cuando, comprueba si en el departamento sigue viviendo la misma persona.</p>
         <p class="origem">El verificador está en el proyecto, con su prueba: <a href="https://github.com/inematds/rede-inema/tree/main/verificador" target="_blank" rel="noopener">carpeta verificador (en portugués)</a>.</p>
       </div>
@@ -563,11 +569,11 @@
       <div class="jl-diag">
 <div class="diag" data-diag>
 <div class="ctl"><span data-rot>Sin canje</span><button type="button" data-btn>Pausar</button></div>
-<svg viewBox="0 0 360 340" role="img" aria-label="Diagrama de la regla sin canje: la página se publica sin exigir un enlace de vuelta; si el socio quiere citar a la comunidad, es su decisión">
+<svg viewBox="0 0 360 340" role="img" aria-label="Diagrama de la regla sin canje: la página se publica sin exigir un enlace de vuelta; si el aliado quiere citar a la comunidad, es su decisión">
 <line class="lnk" x1="30" y1="76" x2="30" y2="268"/>
 <g class="nd" data-dwell="1000" transform="translate(30,20)"><rect width="300" height="56" rx="12"/><text class="t" x="16" y="24">1 · La página se publica</text><text class="s" x="16" y="43">sin pedir nada a cambio</text></g>
 <g class="nd wait" data-dwell="2400" data-checks="¿enlace de vuelta?|no es condición ✓" data-pref="" transform="translate(30,118)"><rect width="300" height="56" rx="12"/><text class="t" x="16" y="24">2 · ¿Enlace de vuelta?</text><text class="s" x="16" y="43">nunca se exige</text></g>
-<g class="nd" data-dwell="1500" transform="translate(30,216)"><rect width="300" height="56" rx="12"/><text class="t" x="16" y="24">3 · Si el socio quiere</text><text class="s" x="16" y="43">cita la marca en un texto propio</text></g>
+<g class="nd" data-dwell="1500" transform="translate(30,216)"><rect width="300" height="56" rx="12"/><text class="t" x="16" y="24">3 · Si el aliado quiere</text><text class="s" x="16" y="43">cita la marca en un texto propio</text></g>
 <text class="ping" x="180" y="322" text-anchor="middle" data-ping></text>
 <circle class="ring" r="20"/><circle class="tok" r="9"/>
 </svg>
@@ -577,18 +583,18 @@
         <p class="num">Regla 4</p>
         <h3>El enlace de vuelta nunca es condición</h3>
         <p class="bom">Para que no se vuelva un "enlázame y yo te enlazo".</p>
-        <p>La página no pide un enlace de vuelta, y la invitación lo dice. Si el socio, por voluntad propia, cita a INEMA en su sitio, eso también ayuda a la comunidad. Pero es su decisión, de preferencia dentro de un texto propio, con el nombre de la marca.</p>
+        <p>La página no pide un enlace de vuelta, y la invitación lo dice. Si el aliado, por voluntad propia, cita a INEMA en su sitio, eso también ayuda a la comunidad. Pero es su decisión, de preferencia dentro de un texto propio, con el nombre de la marca.</p>
         <p class="analogia"><b>Como en el día a día:</b> elogiar un restaurante porque te gustó, y no porque el dueño prometió elogiar el tuyo.</p>
-        <p class="origem">Base: Google incluye el "intercambio excesivo de enlaces", las "páginas de socios solo para intercambiar enlaces" y "exigir un enlace por contrato" como <a href="https://developers.google.com/search/docs/essentials/spam-policies#link-spam" target="_blank" rel="noopener">spam de enlaces</a>.</p>
+        <p class="origem">Base: Google incluye el "intercambio excesivo de enlaces", las "páginas de aliados solo para intercambiar enlaces" y "exigir un enlace por contrato" como <a href="https://developers.google.com/search/docs/essentials/spam-policies#link-spam" target="_blank" rel="noopener">spam de enlaces</a>.</p>
       </div>
     </article>
   </div>
 
   <div class="tabela-wrap">
   <table class="tabela">
-    <thead><tr><th></th><th>Red INEMA</th><th>Red de enlaces comprados</th><th>Página de socios común</th></tr></thead>
+    <thead><tr><th></th><th>Red INEMA</th><th>Red de enlaces comprados</th><th>Página de aliados común</th></tr></thead>
     <tbody>
-      <tr><th>Quién entra</th><td>invitado con un caso real</td><td>quien paga</td><td>cualquier socio</td></tr>
+      <tr><th>Quién entra</th><td>invitado con un caso real</td><td>quien paga</td><td>cualquier aliado</td></tr>
       <tr><th>Qué tiene la página</th><td>historia, caso con prueba, un enlace</td><td>texto hecho para el enlace</td><td>logo y enlace</td></tr>
       <tr><th>Enlace de vuelta</th><td>nunca se exige</td><td>a veces se exige</td><td>casi siempre pactado</td></tr>
       <tr><th>Prueba del sitio</th><td>sí, y se vuelve a revisar</td><td>no</td><td>no</td></tr>
@@ -612,7 +618,7 @@
       <h3>Lo que Google castiga</h3>
       <ul class="lista">
         <li><div><strong>Comprar o vender enlaces</strong><span>incluido canjear un producto o servicio por un enlace.</span></div></li>
-        <li><div><strong>Intercambio masivo de enlaces</strong><span>y páginas de socios hechas solo para eso.</span></div></li>
+        <li><div><strong>Intercambio masivo de enlaces</strong><span>y páginas de aliados hechas solo para eso.</span></div></li>
         <li><div><strong>Exigir un enlace por contrato</strong><span>sin dejar que el dueño del sitio marque el enlace.</span></div></li>
       </ul>
     </div>
@@ -651,6 +657,7 @@
       </ul>
     </div>
   </div>
+  <p class="analogia"><b>Como en el día a día:</b> la llave de la oficina. Cualquiera puede decir que la sala es suya, pero solo quien tiene la llave puede dejar una nota adentro. La señal en el sitio es esa nota.</p>
   </div>
 
   <div class="questao">
@@ -668,6 +675,7 @@
       <p>Solo pídelo: la página se retira, y el pedido se atiende el mismo día. Nombre, foto y caso solo se hacen públicos con tu aprobación por escrito.</p>
     </div>
   </div>
+  <p class="analogia"><b>Como en el día a día:</b> la placa de bronce en la entrada del edificio. Se queda mientras la empresa está allí; si la empresa se muda o cierra, la placa se retira, y el conserje pasa de vez en cuando a revisar.</p>
   </div>
 </div></section>
 
@@ -701,10 +709,10 @@
 <section id="calendario"><div class="wrap">
   <p class="kicker">Calendario</p>
   <h2>Cómo lo vamos a implementar: pruebas en diciembre, recursos en enero</h2>
-  <p class="sub">La página de la Red ya está publicada, vacía, en portugués, inglés y español. Solo entrará en Google cuando tenga al primer socio.</p>
+  <p class="sub">La página de la Red ya está publicada, vacía, en portugués, inglés y español. Solo entrará en Google cuando tenga al primer aliado.</p>
   <div class="cal">
-    <div class="bloco"><p class="mes">Diciembre de 2026</p><h3>Fase de prueba</h3><p class="mut">Se invita a los primeros miembros, uno por uno. Cada página pasa por los 6 pasos y se publica cuando el socio aprueba el texto. El proceso se ajusta según lo que vaya apareciendo.</p></div>
-    <div class="bloco"><p class="mes">Enero de 2027</p><h3>La Red suma recursos</h3><p class="mut">Con las primeras páginas publicadas, la Red suma recursos para los socios. Quedan en los espacios de la comunidad, separados de la página pública, que solo presenta a las personas.</p></div>
+    <div class="bloco"><p class="mes">Diciembre de 2026</p><h3>Fase de prueba</h3><p class="mut">Se invita a los primeros miembros, uno por uno. Cada página pasa por los 6 pasos y se publica cuando el aliado aprueba el texto. El proceso se ajusta según lo que vaya apareciendo.</p></div>
+    <div class="bloco"><p class="mes">Enero de 2027</p><h3>La Red suma recursos</h3><p class="mut">Con las primeras páginas publicadas, la Red suma recursos para los aliados. Quedan en los espacios de la comunidad, separados de la página pública, que solo presenta a las personas.</p></div>
   </div>
 </div></section>
 
@@ -723,11 +731,11 @@
       <button class="btn" id="copiar" type="button">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg><span id="copiarTxt">Copiar el pedido</span></button>
     </div>
-<pre id="pedidoTxt">Lee el repositorio https://github.com/inematds/rede-inema (el README y las carpetas modelos y verificador; están en portugués, respóndeme en español). Después pregúntame si quiero (a) entrar en una red de socios como la Red INEMA o (b) armar una red así en mi comunidad o en mi sitio. Para (a): mira mi sitio, dime si tiene dirección propia, cuál de las tres pruebas de propiedad es más fácil para mí y cómo contar mi caso de IA con pruebas. Para (b): dime, en lenguaje simple, qué pasos y reglas necesito, qué riesgos de la lista se aplican a mí y adapta el texto de la invitación al nombre de mi comunidad. No instales, no publiques ni cambies nada antes de mi sí. Con mi sí: ejecuta la prueba del verificador y revisa mi sitio con él.</pre>
+<pre id="pedidoTxt">Lee el repositorio https://github.com/inematds/rede-inema (el README y las carpetas modelos y verificador; están en portugués, respóndeme en español). Después pregúntame si quiero (a) entrar en una red de aliados como la Red INEMA o (b) armar una red así en mi comunidad o en mi sitio. Para (a): mira mi sitio, dime si tiene dirección propia, cuál de las tres pruebas de propiedad es más fácil para mí y cómo contar mi caso de IA con pruebas. Para (b): dime, en lenguaje simple, qué pasos y reglas necesito, qué riesgos de la lista se aplican a mí y adapta el texto de la invitación al nombre de mi comunidad. No instales, no publiques ni cambies nada antes de mi sí. Con mi sí: ejecuta la prueba del verificador y revisa mi sitio con él.</pre>
   </div>
   <span class="vh" id="aviso" role="status" aria-live="polite"></span>
   <div class="cartoes3">
-    <div class="bloco"><h3>¿Solo quieres ver cómo queda?</h3><p class="mut">La <a href="https://inema.club/parceiros/" target="_blank" rel="noopener">página de la Red INEMA</a> ya está publicada. Los primeros socios entran en diciembre.</p></div>
+    <div class="bloco"><h3>¿Solo quieres ver cómo queda?</h3><p class="mut">La <a href="https://inema.club/parceiros/" target="_blank" rel="noopener">página de la Red INEMA</a> ya está publicada. Los primeros aliados entran en diciembre.</p></div>
     <div class="bloco"><h3>¿Dónde se descarga?</h3><p class="mut">No hay instalador: es una carpeta con el texto de la invitación, la lista de riesgos, la plantilla de la página y el verificador. <a href="https://github.com/inematds/rede-inema/archive/refs/heads/main.zip">Descarga el ZIP</a> o mira el <a href="https://github.com/inematds/rede-inema" target="_blank" rel="noopener">repositorio (en portugués)</a>.</p></div>
     <div class="bloco"><h3>¿Es técnico?</h3><p class="mut">Cómo ejecutar el verificador, su prueba y los pasos con cada comando están en el <a href="https://github.com/inematds/rede-inema/blob/main/README.es.md#instalación-técnica" target="_blank" rel="noopener">README</a>.</p></div>
   </div>
@@ -748,8 +756,7 @@
   <div class="numeros">
     <div class="numero"><b>8 de 8</b><span>casos simulados que el verificador acierta: sitio real detrás de un antibot, dirección gratuita, sitio que responde "sí" a todo, prueba fuera de lugar, perfil de red social, nombre no válido y las tres pruebas aceptadas.</span></div>
     <div class="numero"><b>23</b><span>tipos de dirección gratuita que el verificador rechaza (wixsite, wordpress.com, netlify.app, Google Sites y otros).</span></div>
-    <div class="numero"><b>3</b><span>idiomas de la página de la Red en inema.club: portugués, inglés y español.</span></div>
-    <div class="numero"><b>0</b><span>socios publicados hoy. La página queda fuera de Google hasta que entre el primero.</span></div>
+    <div class="numero"><b>0</b><span>aliados publicados hoy. La página queda fuera de Google hasta que entre el primero.</span></div>
   </div>
   <p class="sub">Prueba ejecutada el 27/11/2026 con el archivo de prueba de la carpeta verificador, sin internet. Las reglas de Google citadas en esta página se verificaron en la misma fecha.</p>
 </div></section>

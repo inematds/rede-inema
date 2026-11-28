@@ -356,6 +356,12 @@
   .hero .f2{align-self:start}
   @media (max-width:480px){ .manchete{font-size:clamp(1.6rem,6.4vw,2.2rem)} }
   .quem-img{width:100%;aspect-ratio:3/2;object-fit:cover;display:block}
+  /* etiquetas longas (Quem convida, O conferidor): coluna própria, sem invadir o texto */
+  .quem{grid-template-columns:150px minmax(0,1fr)}
+  @media (max-width:480px){ .quem{grid-template-columns:1fr} }
+  .tag{white-space:normal;line-height:1.25;max-width:100%}
+  #prova .numeros{grid-template-columns:repeat(3,minmax(0,1fr))}
+  @media (max-width:900px){ #prova .numeros{grid-template-columns:1fr} }
   .cal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:26px}
   .cal .bloco .mes{font:800 .8rem Sora,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--amb-t)}
   .cal .bloco h3{margin-top:6px}
@@ -651,6 +657,7 @@
       </ul>
     </div>
   </div>
+  <p class="analogia"><b>In everyday life:</b> the office key. Anyone can say the room is theirs, but only the person with the key can leave a note inside. The signal on the site is that note.</p>
   </div>
 
   <div class="questao">
@@ -668,6 +675,7 @@
       <p>Just ask: the page comes down, and the request is handled the same day. Your name, photo and case only become public with your written approval.</p>
     </div>
   </div>
+  <p class="analogia"><b>In everyday life:</b> the brass plaque at the building entrance. It stays while the company is there; if the company moves or closes, the plaque comes down, and the caretaker walks by now and then to check.</p>
   </div>
 </div></section>
 
@@ -748,7 +756,6 @@
   <div class="numeros">
     <div class="numero"><b>8 of 8</b><span>simulated cases the checker gets right: a real site behind anti-bot protection, a free address, a site that answers "yes" to everything, proof in the wrong place, a social media profile, an invalid name and the three accepted proofs.</span></div>
     <div class="numero"><b>23</b><span>types of free address the checker rejects (wixsite, wordpress.com, netlify.app, Google Sites and others).</span></div>
-    <div class="numero"><b>3</b><span>languages for the Network page on inema.club: Portuguese, English and Spanish.</span></div>
     <div class="numero"><b>0</b><span>partners published today. The page stays off Google until the first one joins.</span></div>
   </div>
   <p class="sub">Test run on November 27, 2026 with the test file in the verificador folder, without internet. The Google rules cited on this page were checked on the same date.</p>

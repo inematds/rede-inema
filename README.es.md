@@ -6,7 +6,7 @@
 
 ## Qué es
 
-¿Ya usas IA en el trabajo y quieres que Google y las IA lo sepan? La Red INEMA es la página de socios de [inema.club](https://inema.club/parceiros/): miembros invitados de la comunidad reciben una página con su propia historia, un caso real de IA y el enlace a su sitio. Es una cita hecha de la forma que las reglas de Google aceptan: por mérito, sin pago y sin intercambio de enlaces. Este proyecto muestra cómo va a funcionar la Red y trae el texto de la invitación, la lista de riesgos, la plantilla de la página y el verificador de sitios, para que cualquier comunidad haga lo mismo.
+¿Ya usas IA en el trabajo y quieres que Google y las IA lo sepan? La Red INEMA es la página de aliados de [inema.club](https://inema.club/parceiros/): miembros invitados de la comunidad reciben una página con su propia historia, un caso real de IA y el enlace a su sitio. Es una cita hecha de la forma que las reglas de Google aceptan: por mérito, sin pago y sin intercambio de enlaces. Este proyecto muestra cómo va a funcionar la Red y trae el texto de la invitación, la lista de riesgos, la plantilla de la página y el verificador de sitios, para que cualquier comunidad haga lo mismo.
 
 ## 📖 Guía
 
@@ -17,7 +17,7 @@ Guía completa (qué es, las 4 reglas, cómo lo vamos a implementar): **https://
 Abre Claude Code o Codex en una carpeta tuya y pega:
 
 ```text
-Lee el repositorio https://github.com/inematds/rede-inema (el README y las carpetas modelos (en portugués) y verificador). Después pregúntame si quiero (a) entrar en una red de socios como la Red INEMA o (b) montar una red así en mi comunidad o en mi sitio. Para (a): mira mi sitio, dime si tiene dirección propia, cuál de las tres pruebas de propiedad es la más fácil para mí y cómo contar mi caso de IA con pruebas. Para (b): dime, en lenguaje sencillo, qué pasos y reglas necesito, qué riesgos de la lista se me aplican y adapta el texto de la invitación al nombre de mi comunidad. No instales, no publiques y no cambies nada antes de mi sí. Con mi sí: ejecuta la prueba del verificador y revisa mi sitio con él.
+Lee el repositorio https://github.com/inematds/rede-inema (el README y las carpetas modelos (en portugués) y verificador). Después pregúntame si quiero (a) entrar en una red de aliados como la Red INEMA o (b) montar una red así en mi comunidad o en mi sitio. Para (a): mira mi sitio, dime si tiene dirección propia, cuál de las tres pruebas de propiedad es la más fácil para mí y cómo contar mi caso de IA con pruebas. Para (b): dime, en lenguaje sencillo, qué pasos y reglas necesito, qué riesgos de la lista se me aplican y adapta el texto de la invitación al nombre de mi comunidad. No instales, no publiques y no cambies nada antes de mi sí. Con mi sí: ejecuta la prueba del verificador y revisa mi sitio con él.
 ```
 
 ## Las 4 reglas
@@ -31,10 +31,10 @@ Base: [políticas de spam de Google](https://developers.google.com/search/docs/e
 
 ## Calendario
 
-- **Diciembre de 2026:** fase de prueba, con los primeros socios invitados uno por uno.
-- **Enero de 2027:** la Red incorpora recursos para los socios.
+- **Diciembre de 2026:** fase de prueba, con los primeros aliados invitados uno por uno.
+- **Enero de 2027:** la Red incorpora recursos para los aliados.
 
-La página [inema.club/parceiros](https://inema.club/parceiros/) ya está en línea en portugués, inglés y español, fuera de Google hasta que entre el primer socio.
+La página [inema.club/parceiros](https://inema.club/parceiros/) ya está en línea en portugués, inglés y español, fuera de Google hasta que entre el primer aliado.
 
 ---
 
@@ -46,7 +46,7 @@ No hay nada que instalar. El verificador es un solo archivo, sin dependencias: n
 |---|---|
 | `modelos/convite.md` | texto de la invitación, con la ficha y las tres pruebas de propiedad |
 | `modelos/riscos.md` | los riscos y qué contiene cada uno, con la regla de Google al lado |
-| `modelos/pagina-do-parceiro.md` | cómo es la página de cada socio y la de la lista, con el JSON-LD |
+| `modelos/pagina-do-parceiro.md` | cómo es la página de cada aliado y la de la lista, con el JSON-LD |
 | `verificador/verifica-parceiro.mjs` | el verificador de la prueba de propiedad |
 | `verificador/teste.mjs` | 8 casos simulados, sin internet |
 | `guia/` | la página de la guía (PT, `en/`, `es/`) |
@@ -57,7 +57,7 @@ No hay nada que instalar. El verificador es un solo archivo, sin dependencias: n
 # un candidato nuevo
 node verificador/verifica-parceiro.mjs fulano-contabil https://fulanocontabil.com.br/
 
-# todos los socios de una lista: [{"slug":"...","site":"https://..."}]
+# todos los aliados de una lista: [{"slug":"...","site":"https://..."}]
 node verificador/verifica-parceiro.mjs --lista parceiros.json
 
 # otra comunidad: cambia el nombre del archivo, del registro DNS y de la meta
@@ -85,12 +85,12 @@ Los 8 casos: sitio detrás de un antibot con el archivo correcto (ok, con aviso)
 | # | Paso | Quién lo hace | Cómo |
 |---|---|---|---|
 | 1 | Invitación por mérito, con el slug ya elegido | 🧠 quien invita | `modelos/convite.md` |
-| 2 | Ficha + caso real con pruebas | 🧠 el socio | responde a la invitación |
-| 3 | Prueba de propiedad en el sitio | 🧠 el socio | archivo, DNS o meta |
+| 2 | Ficha + caso real con pruebas | 🧠 el aliado | responde a la invitación |
+| 3 | Prueba de propiedad en el sitio | 🧠 el aliado | archivo, DNS o meta |
 | 4 | Verificación | ⚙️ verificador + 🧠 ojo humano | `node verificador/verifica-parceiro.mjs <slug> <site>`; revisar a mano el nombre de la empresa, el sector y el contenido |
 | 5 | Texto único (y traducción EN/ES, si la hay) | 🧠 quien invita | `modelos/pagina-do-parceiro.md` |
-| 6 | Aprobación por escrito del texto final | 🧠 el socio | vale como autorización de nombre, foto y caso |
-| 7 | Página en línea | ⚙️ publicación del sitio | hub con `noindex` hasta el primer socio |
+| 6 | Aprobación por escrito del texto final | 🧠 el aliado | vale como autorización de nombre, foto y caso |
+| 7 | Página en línea | ⚙️ publicación del sitio | hub con `noindex` hasta el primer aliado |
 | 8 | Nueva revisión cada cierto tiempo | ⚙️ verificador (ideal: timer mensual) + 🧠 ojo humano | `node verificador/verifica-parceiro.mjs --lista parceiros.json`; quien falle recibe un aviso y, si no lo corrige, sale |
 
 ---

@@ -356,6 +356,12 @@
   .hero .f2{align-self:start}
   @media (max-width:480px){ .manchete{font-size:clamp(1.6rem,6.4vw,2.2rem)} }
   .quem-img{width:100%;aspect-ratio:3/2;object-fit:cover;display:block}
+  /* etiquetas longas (Quem convida, O conferidor): coluna própria, sem invadir o texto */
+  .quem{grid-template-columns:150px minmax(0,1fr)}
+  @media (max-width:480px){ .quem{grid-template-columns:1fr} }
+  .tag{white-space:normal;line-height:1.25;max-width:100%}
+  #prova .numeros{grid-template-columns:repeat(3,minmax(0,1fr))}
+  @media (max-width:900px){ #prova .numeros{grid-template-columns:1fr} }
   .cal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:26px}
   .cal .bloco .mes{font:800 .8rem Sora,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--amb-t)}
   .cal .bloco h3{margin-top:6px}
@@ -651,6 +657,7 @@
       </ul>
     </div>
   </div>
+  <p class="analogia"><b>Como no dia a dia:</b> a chave do escritório. Qualquer um pode dizer que a sala é dele, mas só quem tem a chave consegue deixar um bilhete lá dentro. O sinal no site é esse bilhete.</p>
   </div>
 
   <div class="questao">
@@ -668,6 +675,7 @@
       <p>É só pedir: a página sai, e o pedido é atendido no mesmo dia. Nome, foto e caso só ficam públicos com a sua aprovação por escrito.</p>
     </div>
   </div>
+  <p class="analogia"><b>Como no dia a dia:</b> a placa de bronze na entrada do prédio. Ela fica enquanto a empresa está lá; se a empresa muda ou fecha, a placa sai, e o zelador passa de tempos em tempos para conferir.</p>
   </div>
 </div></section>
 
@@ -748,7 +756,6 @@
   <div class="numeros">
     <div class="numero"><b>8 de 8</b><span>casos simulados que o conferidor acerta: site real atrás de antibot, endereço grátis, site que responde "sim" a tudo, prova fora do lugar, perfil de rede social, nome inválido e as três provas aceitas.</span></div>
     <div class="numero"><b>23</b><span>tipos de endereço grátis que o conferidor recusa (wixsite, wordpress.com, netlify.app, Google Sites e outros).</span></div>
-    <div class="numero"><b>3</b><span>idiomas da página da Rede no inema.club: português, inglês e espanhol.</span></div>
     <div class="numero"><b>0</b><span>parceiros publicados hoje. A página fica fora do Google até o primeiro entrar.</span></div>
   </div>
   <p class="sub">Teste rodado em 27/11/2026 com o arquivo de teste da pasta verificador, sem internet. As regras do Google citadas nesta página foram conferidas na mesma data.</p>
