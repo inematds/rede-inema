@@ -6,7 +6,7 @@
 
 ## O que é
 
-Você já usa IA no trabalho e quer que o Google e as IAs saibam disso? A Rede INEMA é a página de parceiros do [inema.club](https://inema.club/parceiros/): membros convidados da comunidade ganham uma página com a própria história, um caso real de IA e o link do site. É uma citação feita do jeito que as regras do Google aceitam: por mérito, sem pagamento e sem troca de links. Este projeto mostra como a Rede vai funcionar e traz o texto do convite, a lista de riscos, o modelo da página e o conferidor de sites, para qualquer comunidade fazer igual.
+Você já usa IA no trabalho e quer que o Google e as IAs saibam disso? A Rede INEMA é a página de parceiros do [inema.club](https://inema.club/parceiros/): membros da comunidade pedem pelo INEMA.PRO e, aprovados pelo mérito do caso, ganham uma página com a própria história, um caso real de IA e o link do site. É uma citação feita do jeito que as regras do Google aceitam: por mérito, sem pagamento e sem troca de links. Este projeto mostra como a Rede vai funcionar e traz o texto do convite, a lista de riscos, o modelo da página e o conferidor de sites, para qualquer comunidade fazer igual.
 
 ## 📖 Guia
 
@@ -29,9 +29,13 @@ Leia o repositório https://github.com/inematds/rede-inema (o README e as pastas
 
 Base: [políticas de spam do Google](https://developers.google.com/search/docs/essentials/spam-policies#link-spam) e [como marcar links pagos](https://developers.google.com/search/docs/crawling-indexing/qualify-outbound-links) (conferidas em 27/11/2026).
 
+## No INEMA, o processo é automático
+
+No INEMA, membros com cadastro em dia pedem pelo menu Rede do INEMA.PRO. Um agente roda de hora em hora: confere o cadastro, o site e a prova de posse, avalia o caso pelo mérito, responde a causa e como melhorar quando recusa, escreve o texto da página e, depois que o membro aprova o texto, publica. Ser membro só dá o direito de pedir; a página fica pelo mérito e não sai só porque a assinatura acabou.
+
 ## Calendário
 
-- **Dezembro de 2026:** fase de teste, com os primeiros parceiros convidados um a um.
+- **Dezembro de 2026:** fase de teste, com os primeiros pedidos pelo menu Rede do INEMA.PRO, avaliados um a um.
 - **Janeiro de 2027:** a Rede ganha recursos para os parceiros.
 
 A página [inema.club/parceiros](https://inema.club/parceiros/) já está no ar em português, inglês e espanhol, fora do Google até o primeiro parceiro entrar.
@@ -84,11 +88,11 @@ Os 8 casos: site atrás de antibot com o arquivo certo (ok, com aviso); endereç
 
 | # | Passo | Quem faz | Como |
 |---|---|---|---|
-| 1 | Convite por mérito, com o slug já escolhido | 🧠 quem convida | `modelos/convite.md` |
-| 2 | Ficha + caso real com prova | 🧠 o parceiro | responde ao convite |
+| 1 | Pedido pelo menu Rede do INEMA.PRO (no INEMA) ou convite (outra comunidade: `modelos/convite.md`) | 🧠 o membro | o código (slug) sai na hora |
+| 2 | Ficha + caso real com prova | 🧠 o parceiro | no próprio pedido |
 | 3 | Prova de posse no site | 🧠 o parceiro | arquivo, DNS ou meta |
 | 4 | Conferência | ⚙️ conferidor + 🧠 olho humano | `node verificador/verifica-parceiro.mjs <slug> <site>`; conferir à mão nome da empresa, setor, conteúdo |
-| 5 | Texto único (e tradução EN/ES, se houver) | 🧠 quem convida | `modelos/pagina-do-parceiro.md` |
+| 5 | Avaliação por mérito + texto único | 🤖 agente (no INEMA) ou 🧠 quem cuida da comunidade | `modelos/pagina-do-parceiro.md` |
 | 6 | Aprovação por escrito do texto final | 🧠 o parceiro | vale como autorização de nome, foto e caso |
 | 7 | Página no ar | ⚙️ publicação do site | hub com `noindex` até o primeiro parceiro |
 | 8 | Rechecagem de tempos em tempos | ⚙️ conferidor (ideal: timer mensal) + 🧠 olho humano | `node verificador/verifica-parceiro.mjs --lista parceiros.json`; quem falhar é avisado e, sem correção, sai |

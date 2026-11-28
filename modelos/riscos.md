@@ -19,6 +19,6 @@ Base: as [políticas de spam do Google](https://developers.google.com/search/doc
 | Setor regulado (saúde, advocacia, finanças) | Sem promessa de resultado; revisão com mais cuidado; o conselho de classe tem regra própria de publicidade |
 | Dados pessoais (LGPD): nome, foto, caso | Aprovação por escrito do texto final, já traduzido. Pedido de retirada atendido no mesmo dia |
 | Parecer vínculo comercial ou de trabalho | Página e convite dizem: sem custo, sem contrato, sem parceria comercial, sem vínculo de trabalho |
-| Parceiro deixa de ser membro | A página pode sair na revisão seguinte; quem convida decide caso a caso. Convite e página avisam |
+| Parceiro deixa de ser membro | Ser membro dá o direito de pedir; a página fica pelo mérito e não sai só porque a assinatura acabou (assim ninguém "paga pela página"). Quem cuida da comunidade pode desligar uma página na revisão |
 | Texto do parceiro com código | A página mostra texto puro. O único link é o site, validado antes de publicar |
 | Dados estruturados exagerados | O JSON-LD descreve a empresa do parceiro como organização própria, sem dizer que ela é membro ou sócia da comunidade |
