@@ -29,6 +29,29 @@ Read the repository https://github.com/inematds/rede-inema (the README and the m
 
 Basis: [Google's spam policies](https://developers.google.com/search/docs/essentials/spam-policies#link-spam) and [how to mark paid links](https://developers.google.com/search/docs/crawling-indexing/qualify-outbound-links) (checked on 27/11/2026).
 
+## How much it costs
+
+The guide, the kit and the page on the Network are free: nobody pays to join. To apply, you need to be an INEMA member and already have a site with its own domain. To use the ready-made request, you need Claude Code or Codex. Check the prices on the official sites. The kit doesn't charge for use.
+
+- **🧠 AI:** Reads the kit, looks at your site, helps tell your case and adapts the invitation to your community. This uses up the limit of the AI plan you're on.
+- **⚙️ Software, no AI:** The checker looks for the proof on the site and rejects free addresses. The test runs 8 simulated cases, with no internet. Both use Node and don't use any AI.
+
+## What’s in the kit
+
+This kit helps you set up a merit-based partner network in your community, with a ready-made invitation, mapped-out risks and a check that each site really belongs to the partner. Here’s what you get:
+
+**The main pieces**
+
+- **[Invitation text (in Portuguese)](modelos/convite.md)**: gives you the ready-made message to invite a partner, with the details to ask for and the three ways to prove the site is theirs.
+- **[List of risks (in Portuguese)](modelos/riscos.md)**: shows what can go wrong, such as a paid link, someone else's site or a made-up result, and the safeguard for each case.
+- **[Partner page template (in Portuguese)](modelos/pagina-do-parceiro.md)**: explains what each partner's page and the network list should include, with an example of the data that search engines read.
+- **[Site checker](verificador/verifica-parceiro.mjs)**: looks for the proof of ownership on the site, rejects free addresses and social media profiles, and tells you whether it passed or what failed.
+
+**What comes with it**
+
+- **[Full list check](verificador/verifica-parceiro.mjs)**: checks all the partners on the list you put together at once and accepts your community's name in the proof.
+- **[Checker test](verificador/teste.mjs)**: runs 8 simulated cases, with no internet, and shows in which of them the checker got it right.
+
 ## At INEMA, the process is automatic
 
 At INEMA, members whose registration is up to date apply through the Rede (Network) menu of INEMA.PRO. An agent runs every hour: it checks the registration, the site and the proof of ownership, assesses the case on its merit, replies with the reason and how to improve when it declines, writes the page text and, after the member approves the text, publishes it. Being a member only gives you the right to apply; the page stays on merit and is not removed just because the subscription has ended.

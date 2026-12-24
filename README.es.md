@@ -29,6 +29,29 @@ Lee el repositorio https://github.com/inematds/rede-inema (el README y las carpe
 
 Base: [políticas de spam de Google](https://developers.google.com/search/docs/essentials/spam-policies#link-spam) y [cómo marcar enlaces pagados](https://developers.google.com/search/docs/crawling-indexing/qualify-outbound-links) (consultadas el 27/11/2026).
 
+## Cuánto cuesta
+
+La guía, el kit y la página en la Red son gratis: nadie paga para entrar. Para pedirlo, necesitas ser miembro de INEMA y ya tener un sitio con dirección propia. Para usar el pedido listo, necesitas Claude Code o Codex. Revisa los precios en los sitios oficiales. El kit no cobra por uso.
+
+- **🧠 IA:** Lee el kit, mira tu sitio, te ayuda a contar tu caso y adapta la invitación a tu comunidad. Esto gasta el límite del plan de la IA que usas.
+- **⚙️ Programa, sin IA:** El verificador busca la prueba en el sitio y rechaza direcciones gratuitas. La prueba ejecuta 8 casos simulados, sin internet. Los dos usan Node y no gastan IA.
+
+## Qué incluye el kit
+
+Este kit te ayuda a montar en tu comunidad una red de aliados por mérito, con la invitación lista, los riesgos identificados y la comprobación de que cada sitio es realmente del aliado. Para eso, recibes lo siguiente:
+
+**Las piezas principales**
+
+- **[Texto de la invitación (en portugués)](modelos/convite.md)**: trae el mensaje listo para invitar a un aliado, con los datos que hay que pedir y las tres formas de demostrar que el sitio es suyo.
+- **[Lista de riesgos (en portugués)](modelos/riscos.md)**: muestra lo que puede salir mal, como un enlace pagado, el sitio de otra persona o un resultado inventado, y la protección para cada caso.
+- **[Modelo de la página del aliado (en portugués)](modelos/pagina-do-parceiro.md)**: explica qué deben tener la página de cada aliado y la lista de la red, con un ejemplo de los datos que leen los buscadores.
+- **[Verificador de sitios](verificador/verifica-parceiro.mjs)**: busca en el sitio la prueba de que es del aliado, rechaza las direcciones gratuitas y las redes sociales, y dice si pasó o qué falló.
+
+**Lo que viene incluido**
+
+- **[Verificación de la lista completa](verificador/verifica-parceiro.mjs)**: comprueba de una sola vez a todos los aliados de la lista que armes y acepta el nombre de tu comunidad en la prueba.
+- **[Prueba del verificador](verificador/teste.mjs)**: ejecuta 8 casos simulados, sin internet, y muestra en cuáles de ellos acertó el verificador.
+
 ## En INEMA, el proceso es automático
 
 En INEMA, los miembros con el registro al día hacen la solicitud desde el menú Rede de INEMA.PRO. Un agente se ejecuta cada hora: verifica el registro, el sitio y la prueba de propiedad, evalúa el caso por su mérito, cuando lo rechaza explica la causa y cómo mejorar, escribe el texto de la página y, después de que el miembro aprueba el texto, la publica. Ser miembro solo da derecho a solicitarla; la página se mantiene por mérito y no se retira solo porque terminó la suscripción.

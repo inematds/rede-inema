@@ -40,6 +40,29 @@ No INEMA, membros com cadastro em dia pedem pelo menu Rede do INEMA.PRO. Um agen
 
 A página [inema.club/parceiros](https://inema.club/parceiros/) já está no ar em português, inglês e espanhol, fora do Google até o primeiro parceiro entrar.
 
+## Quanto custa
+
+O guia, o kit e a página na Rede são grátis: ninguém paga para entrar. Para pedir, você precisa ser membro do INEMA e já ter um site com endereço próprio. Para usar o pedido pronto, precisa do Claude Code ou do Codex. Confira os preços nos sites oficiais. O kit não cobra por uso.
+
+- **🧠 IA:** Lê o kit, olha o seu site, ajuda a contar o seu caso e adapta o convite à sua comunidade. Isso gasta o limite do plano da IA que você usa.
+- **⚙️ Programa, sem IA:** O conferidor procura a prova no site e recusa endereço grátis. O teste roda 8 casos simulados, sem internet. Os dois usam o Node e não gastam IA.
+
+## O que vem no kit
+
+Este kit serve para você montar na sua comunidade uma rede de parceiros por mérito, com convite pronto, riscos mapeados e conferência de que cada site é mesmo do parceiro. Para isso, você recebe:
+
+**As peças principais**
+
+- **[Texto do convite](modelos/convite.md)**: traz a mensagem pronta para chamar um parceiro, com os dados a pedir e as três formas de provar que o site é dele.
+- **[Lista de riscos](modelos/riscos.md)**: mostra o que pode dar errado, como link pago, site de outra pessoa ou resultado inventado, e a proteção para cada caso.
+- **[Modelo da página do parceiro](modelos/pagina-do-parceiro.md)**: explica o que a página de cada parceiro e a lista da rede devem ter, com um exemplo dos dados que os buscadores leem.
+- **[Conferidor de sites](verificador/verifica-parceiro.mjs)**: procura a prova de posse no site, recusa endereço grátis e rede social, e diz se passou ou o que falhou.
+
+**O que vem junto**
+
+- **[Conferência da lista inteira](verificador/verifica-parceiro.mjs)**: confere de uma vez todos os parceiros da lista que você montar e aceita o nome da sua comunidade na prova.
+- **[Teste do conferidor](verificador/teste.mjs)**: roda 8 casos simulados, sem internet, e mostra em quais deles o conferidor acertou.
+
 ---
 
 ## Instalação técnica
